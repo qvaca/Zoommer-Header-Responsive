@@ -1,15 +1,22 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
 .main-header {
   background-color: #f26522;
   padding: 12px 0;
-  color: white;
 }
 .main-header .container {
-  max-width: 1200px;
-  margin: 0 auto;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 20px;
 }
 .main-header .header-left .phone-link {
   display: flex;
@@ -27,25 +34,81 @@
   display: flex;
   list-style: none;
   gap: 25px;
+  align-items: center;
   margin: 0;
   padding: 0;
-  align-items: center;
 }
-.main-header .header-right ul li a {
+.main-header .header-right a {
   color: white;
   text-decoration: none;
   font-size: 14px;
-  transition: opacity 0.3s;
 }
-.main-header .header-right ul li a:hover {
-  opacity: 0.8;
+.main-header .header-right .lang-switcher img {
+  width: 24px;
+  height: auto;
 }
-.main-header .header-right ul li .lang-switcher {
+
+.main-navbar {
+  display: none;
+  background-color: #ffffff;
+  padding: 10px 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.main-navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.main-navbar .nav-left, .main-navbar .nav-right {
   display: flex;
   align-items: center;
+  gap: 15px;
 }
-.main-header .header-right ul li .lang-switcher img {
+.main-navbar .logo img {
+  width: 100px;
+  height: auto;
+  display: block;
+}
+.main-navbar .icon-btn img {
+  width: 24px;
+  height: auto;
+  display: block;
+}
+.main-navbar .lang-switcher img {
   width: 28px;
   height: auto;
-  border-radius: 2px;
+  display: block;
+}
+.main-navbar .hamburger-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.main-navbar .hamburger-btn span {
+  width: 22px;
+  height: 2px;
+  background: #333;
+}
+.main-navbar .icon-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.main-navbar .lang-switcher {
+  border: 1px solid #eee;
+  padding: 4px;
+  border-radius: 6px;
+}
+
+@media (max-width: 1022px) {
+  body .main-header {
+    display: none;
+  }
+  .main-navbar {
+    display: flex;
+  }
 }/*# sourceMappingURL=style.css.map */
